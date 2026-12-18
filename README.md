@@ -1,19 +1,26 @@
-# Hi, I'm Abdihafidh
+### Abdihafidh Ahmed
 
-I build small full-stack projects and I'm currently learning cybersecurity fundamentals — tracking my progress in [cybersec-learning-tracking](https://cybersec-learning-tracking.vercel.app).
+Junior cybersecurity and digital forensics analyst based in Nairobi. Final-year B.Sc. Applied Computer Technology student (Forensic IT & Cybercrime) at USIU-Africa.
 
-## Tech stack
+I build lab environments that detect attacks, investigate what happened and document the evidence.
 
-- **Languages:** Python, C#, HTML/CSS/JavaScript
-- **Focus areas:** web apps, automation scripts, cybersecurity basics
+**Focus areas**
+- Security operations: SIEM, log analysis, detection engineering
+- Digital forensics: evidence handling, artifact analysis, timelines
+- Cloud security: IAM, infrastructure as code, security automation
+- Automation: workflow orchestration, APIs and AI-assisted operations
 
-## Featured projects
+**Portfolio**
 
-| Project | Description |
-| --- | --- |
-| [PROJECT.EXE-Wallpaper](https://github.com/abdihafidh/PROJECT.EXE-Wallpaper) | Pixelated "Creation of Adam" wallpaper with a custom overlay (1920x1280) |
-| [coding-challenge](https://github.com/abdihafidh/coding-challenge) | C# coding exercises and challenge solutions |
+| Project | What it shows | Status |
+|---|---|---|
+| SentinelSOC | Wazuh + Sysmon SOC lab with custom detections and ATT&CK-mapped investigations | In progress |
+| NexusFlow | n8n, FastAPI and PostgreSQL automation platform: SOC alert triage, IT helpdesk, onboarding and daily reports, with AI-assisted classification | Planned |
+| ForensicX | Forensic investigation from evidence acquisition to final report, with a Python timeline tool | Planned |
+| CloudShield | AWS security assessment with Terraform, Checkov and a GitHub Actions security pipeline | Planned |
 
-## GitHub stats
+**Tools:** Wazuh · Sysmon · Kali Linux · Nmap · Autopsy · Python · Bash · PostgreSQL · Git
 
-![Abdihafidh's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdihafidh&show_icons=true&theme=default)
+**Languages:** English, Kiswahili
+
+[LinkedIn](https://www.linkedin.com/in/abdihafidh-ahmed-90a012294)
